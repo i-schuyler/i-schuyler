@@ -13,11 +13,11 @@ I do not see it as “just a product.” It is closer to an ecosystem direction:
 
 ## What I build
 My work currently includes:
+- early ecosystem and infrastructure work related to [Heartloom](https://heartloom.one)
 - embedded systems, firmware, and device tooling
 - website UI/UX development and hosting infrastructure
 - repair-oriented and investigation-heavy technical work
 - utilities that make systems easier to optimize and maintain
-- early ecosystem and infrastructure work related to [Heartloom](https://heartloom.one)
 
 ## Featured work
 - **[heartloom-source](https://github.com/i-schuyler/heartloom-source)** — upstream source texts for Heartloom’s meaning, law, and orientation
