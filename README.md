@@ -23,7 +23,7 @@ My work currently includes:
 - **[heartloom-source](https://github.com/i-schuyler/heartloom-source)** — upstream source texts for Heartloom’s meaning, law, and orientation
 - **[heartloom-identity](https://github.com/i-schuyler/heartloom-identity)** — downstream identity, inheritance workflow, and ecosystem-shaping infrastructure for the Heartloom repo constellation
 - **[heartloom-vaultmeta](https://github.com/i-schuyler/heartloom-vaultmeta)** — stable Markdown reports that make Obsidian vaults easier to read and navigate
-- **[esp32-s3-media-player](https://github.com/i-schuyler/esp32-s3-media-player)** — embedded firmware and local web tooling for media playback
+- **[termux-dashboard](https://github.com/i-schuyler/termux-dashboard)** — one-tap project entry for Termux and tmux.
 - **[Tesla-M3-Bms-Software](https://github.com/i-schuyler/Tesla-M3-Bms-Software)** — embedded firmware and investigation-driven technical work for Tesla Model 3 battery management hardware
 
 ## Support my work
